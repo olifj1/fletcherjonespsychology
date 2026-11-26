@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-11-26 — Added Kathryn's portrait (About me) and waiting room / therapy room photos (Therapy page); photos resized and stripped of metadata.
 - 2026-11-26 — Full site replaces the holding page: Home, About me, Psychological Therapy, Clinical Supervision, Workshops, Fees and Contact pages, using Kathryn's supplied text (typos corrected); mobile menu; HCPC number and crisis contacts in footer; email buttons instead of forms.
 - 2026-11-11 — Replaced the leaf header mark with the FJ monogram logo (green on transparent); favicon and touch icons updated to match.
 - 2026-11-08 — Removed app-style features (home-screen manifest, offline caching, zoom lock); retired service worker clears old caches; added favicon link and project docs.

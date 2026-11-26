@@ -1,14 +1,12 @@
 # Tasks
 
 ## Waiting on content
-- [ ] Photo of Kathryn for About me
-- [ ] Home page photo
-- [ ] Photos of the waiting room and therapy room (Therapy page, "The practical bits")
+- [ ] Home page photo (or decide the FJ monogram stays)
 - [ ] Client quotes — later; check HCPC guidance on testimonials first
 - [ ] Links page — content still to come; add to the menu when ready
 
 ## Design and build
-- [ ] Add photos as they arrive (in `assets/`, sized for the web)
+- [ ] Kathryn to review the preview and approve the wording Claude added (home cards, "At a glance" boxes, contact note)
 - [ ] Check layouts on small and large phones and desktop; accessibility pass
 
 ## At launch

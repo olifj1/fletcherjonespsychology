@@ -192,6 +192,18 @@ h1 { margin: 0; font-size: clamp(42px, 6vw, 76px); line-height: 1.02; letter-spa
 .contact-email { font-size: clamp(17px, 2.2vw, 22px); overflow-wrap: anywhere; }
 .contact-card .note { margin: 22px 0 0; color: var(--muted); font-size: 15px; }
 
+/* ---------- Photos ---------- */
+.hero-split { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 360px); gap: clamp(30px, 6vw, 80px); align-items: center; }
+.portrait { margin: 0; }
+.portrait img {
+  display: block; width: 100%; aspect-ratio: 4 / 5; object-fit: cover;
+  border-radius: 200px 200px 28px 28px; box-shadow: var(--shadow);
+}
+.room-photos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; margin-top: 28px; }
+.room { margin: 0; }
+.room img { display: block; width: 100%; aspect-ratio: 4 / 3; object-fit: cover; border-radius: var(--radius); box-shadow: var(--shadow-soft); }
+.room figcaption { margin-top: 10px; color: var(--muted); font-size: 14px; }
+
 /* ---------- Call to action ---------- */
 .cta-band { padding: 20px 0 80px; }
 .cta-inner {
@@ -253,6 +265,8 @@ h1 { margin: 0; font-size: clamp(42px, 6vw, 76px); line-height: 1.02; letter-spa
   .hero-art { max-width: 340px; margin: 0 auto; }
   .side { position: static; }
   .card-grid, .detail-grid { grid-template-columns: 1fr; }
+  .hero-split { grid-template-columns: 1fr; }
+  .page-hero .portrait { max-width: 280px; }
   .cta-inner { flex-direction: column; align-items: flex-start; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
   .footer-help { grid-column: 1 / -1; }
@@ -269,6 +283,7 @@ h1 { margin: 0; font-size: clamp(42px, 6vw, 76px); line-height: 1.02; letter-spa
   .page-hero { padding: 36px 0 16px; }
   .prose, .home-hero-copy > p:not(.eyebrow):not(.lede) { font-size: 16.5px; }
   .fee-grid { grid-template-columns: 1fr; }
+  .room-photos { grid-template-columns: 1fr; }
   .fact-card, .detail, .fee-card, .card, .contact-card, .safety { padding: 24px; }
   .footer-grid { grid-template-columns: 1fr; gap: 28px; }
   .footer-base { flex-direction: column; gap: 4px; }
