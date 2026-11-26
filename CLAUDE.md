@@ -4,19 +4,20 @@ Small static website for Fletcher-Jones Psychology, the private clinical psychol
 
 - Live: https://fletcherjonespsychology.co.uk/ (also https://olifj1.github.io/fletcherjonespsychology/)
 - Contact email: kathryn@fletcherjonespsychology.co.uk
-- Currently a "coming soon" holding page. The full site (Home, About, Contact) is in progress — see TASKS.md.
+- Full site built from Kathryn's supplied text (Nov 2026); still `noindex` until launch. Photos to come — see TASKS.md.
+- HCPC registration: PYL34865 (shown in the footer, linked to the HCPC register).
 
 ## Layout
 
 All site files live in the repo root:
 
-- `index.html` — page markup
+- `index.html` (Home), `about.html`, `therapy.html`, `supervision.html`, `workshops.html`, `fees.html`, `contact.html` — one page per menu item. Header, menu and footer are repeated in each file: change all seven together.
 - `style.css` — all styling
-- `app.js` — small enhancements (header scroll state, footer year)
+- `app.js` — header scroll state, mobile menu, scroll reveals, footer year
 - `sw.js` — retired service worker; it only clears old caches and unregisters itself. Keep it until there's no chance of old visitors returning (well into 2027), then delete it.
 - `icon-192.png`, `icon-512.png` — favicon / touch icon (FJ monogram on cream). Linked with `?v=2`; bump it if they change again.
 - `CNAME` — custom domain. **Never remove or change.**
-- `assets/` — images. `logo.png` is the FJ monogram in brand green (#47665a) on transparent, made from the owner's black-on-white original.
+- `assets/` — images. `logo.png` is the FJ monogram in brand green (#47665a) on transparent, made from the owner's black-on-white original. `monogram-large.png` is the big faint version used on the home page.
 
 ## Working method
 
@@ -26,6 +27,7 @@ All site files live in the repo root:
 - After a merge, start the next change from the updated `main`. If a PR is still open, add commits to it and update its description.
 - Keep TASKS.md (remove finished items) and CHANGELOG.md (one line per change) up to date in the same PR as the work.
 - Test before pushing: serve locally with `python3 -m http.server`, check pages in a headless browser for broken links, missing images and console errors, then tell the owner what to check on their phone.
+- `style.css` and `app.js` are linked with `?v=3`; bump the number when they change so phones fetch the new version.
 - Images go in `assets/`, sized sensibly for the web. If a changed image doesn't update live, add a version to its URL (`photo.jpg?v=2`).
 - UK English. Small, focused changes, one topic per PR.
 
@@ -33,6 +35,7 @@ All site files live in the repo root:
 
 - This is a clinical practice site. Don't invent qualifications, registrations, specialisms, testimonials or clinical claims — use only wording Kathryn has supplied or approved.
 - The repo is public: never commit patient information, contact submissions, credentials or anything confidential.
+- Contact is by email buttons (`mailto:`), by the owner's choice. The address is kathryn@fletcherjonespsychology.co.uk (not kathryn.walsh@).
 - No contact or intake forms that collect personal or clinical details; contact is by email link unless the owner decides otherwise (would need a UK GDPR review).
 - The page has `noindex, nofollow` while in development. Remove it at launch.
 - DNS and email are with IONOS; site changes never involve the mail DNS records.
