@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://fletcherjonespsychology.co.uk/sitemap.xml
