@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-05 — Launch: removed `noindex` from all pages; added robots.txt and sitemap.xml.
 - 2026-12-05 — Portrait frame changed from arched to rounded rectangle (Kathryn's feedback).
 - 2026-11-26 — Added Kathryn's portrait (About me) and waiting room / therapy room photos (Therapy page); photos resized and stripped of metadata.
 - 2026-11-26 — Full site replaces the holding page: Home, About me, Psychological Therapy, Clinical Supervision, Workshops, Fees and Contact pages, using Kathryn's supplied text (typos corrected); mobile menu; HCPC number and crisis contacts in footer; email buttons instead of forms.

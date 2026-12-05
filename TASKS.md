@@ -6,12 +6,11 @@
 - [ ] Links page — content still to come; add to the menu when ready
 
 ## Design and build
-- [ ] Kathryn to review the preview and approve the wording Claude added (home cards, "At a glance" boxes, contact note)
 - [ ] Check layouts on small and large phones and desktop; accessibility pass
 
-## At launch
-- [ ] Remove `noindex, nofollow` from every page; review titles and descriptions
-- [ ] Add a privacy notice and any professional disclosures needed
+## After launch
+- [ ] Privacy notice: Kathryn to confirm the bracketed items in the draft, then add it as a page linked from the footer
+- [ ] Optional: submit the sitemap in Google Search Console
 - [ ] Optional: verify the domain in GitHub with a DNS TXT record
 
 ## Later

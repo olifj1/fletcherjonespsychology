@@ -4,7 +4,7 @@ Small static website for Fletcher-Jones Psychology, the private clinical psychol
 
 - Live: https://fletcherjonespsychology.co.uk/ (also https://olifj1.github.io/fletcherjonespsychology/)
 - Contact email: kathryn@fletcherjonespsychology.co.uk
-- Full site built from Kathryn's supplied text (Nov 2026); still `noindex` until launch. See TASKS.md.
+- Full site built from Kathryn's supplied text (Nov 2026); launched 5 Dec 2026 and visible to search engines. See TASKS.md.
 - HCPC registration: PYL34865 (shown in the footer, linked to the HCPC register).
 
 ## Layout
@@ -37,6 +37,7 @@ All site files live in the repo root:
 - The repo is public: never commit patient information, contact submissions, credentials or anything confidential.
 - Contact is by email buttons (`mailto:`), by the owner's choice. The address is kathryn@fletcherjonespsychology.co.uk (not kathryn.walsh@).
 - No contact or intake forms that collect personal or clinical details; contact is by email link unless the owner decides otherwise (would need a UK GDPR review).
-- The page has `noindex, nofollow` while in development. Remove it at launch.
+- The site is live and indexable. `robots.txt` and `sitemap.xml` list the pages — add any new page to `sitemap.xml`.
+- A draft privacy notice is with Kathryn (a Claude Doc); only add it to the site once she has confirmed the bracketed items.
 - DNS and email are with IONOS; site changes never involve the mail DNS records.
 - Not the same project as the owner's game / Learning Play app — keep them separate.
