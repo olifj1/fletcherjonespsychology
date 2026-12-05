@@ -4,7 +4,7 @@ Small static website for Fletcher-Jones Psychology, the private clinical psychol
 
 - Live: https://fletcherjonespsychology.co.uk/ (also https://olifj1.github.io/fletcherjonespsychology/)
 - Contact email: kathryn@fletcherjonespsychology.co.uk
-- Full site built from Kathryn's supplied text (Nov 2026); still `noindex` until launch. Photos to come — see TASKS.md.
+- Full site built from Kathryn's supplied text (Nov 2026); still `noindex` until launch. See TASKS.md.
 - HCPC registration: PYL34865 (shown in the footer, linked to the HCPC register).
 
 ## Layout
@@ -27,7 +27,7 @@ All site files live in the repo root:
 - After a merge, start the next change from the updated `main`. If a PR is still open, add commits to it and update its description.
 - Keep TASKS.md (remove finished items) and CHANGELOG.md (one line per change) up to date in the same PR as the work.
 - Test before pushing: serve locally with `python3 -m http.server`, check pages in a headless browser for broken links, missing images and console errors, then tell the owner what to check on their phone.
-- `style.css` and `app.js` are linked with `?v=4`; bump the number when they change so phones fetch the new version.
+- `style.css` and `app.js` are linked with `?v=5`; bump the number when they change so phones fetch the new version.
 - Images go in `assets/`, sized sensibly for the web. If a changed image doesn't update live, add a version to its URL (`photo.jpg?v=2`).
 - UK English. Small, focused changes, one topic per PR.
 
