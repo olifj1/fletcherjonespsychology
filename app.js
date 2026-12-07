@@ -22,8 +22,15 @@ document.addEventListener("click", e => {
   if (header.classList.contains("menu-open") && !header.contains(e.target)) setMenu(false);
 });
 
-// Gentle reveal on scroll
+// Gentle reveal on scroll. The inline script in each page's <head> turns hiding on
+// (and turns it off again after 3s if this file never runs). Here, everything is
+// shown after 2.5s whatever happens, so a page can never stay half-blank.
+window.fjReady = true;
 const reveals = document.querySelectorAll(".reveal");
+const showAll = () => reveals.forEach(el => el.classList.add("in"));
+setTimeout(showAll, 2500);
+// Pages restored by the Back button: show everything straight away.
+window.addEventListener("pageshow", e => { if (e.persisted) showAll(); });
 if ("IntersectionObserver" in window) {
   const io = new IntersectionObserver(entries => {
     entries.forEach(entry => {
@@ -32,7 +39,7 @@ if ("IntersectionObserver" in window) {
   }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
   reveals.forEach(el => io.observe(el));
 } else {
-  reveals.forEach(el => el.classList.add("in"));
+  showAll();
 }
 
 // Clean up the old offline/app service worker for anyone who visited before it was removed.

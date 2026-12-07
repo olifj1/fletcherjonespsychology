@@ -10,7 +10,8 @@
 
 ## After launch
 - [ ] Privacy notice: Kathryn to confirm the bracketed items in the draft, then add it as a page linked from the footer
-- [ ] Optional: submit the sitemap in Google Search Console
+- [ ] Google Search Console: verify the domain (DNS TXT record in IONOS), submit sitemap.xml, request indexing of the home page
+- [ ] Add the website link to Kathryn's Psychology Today profile (helps Google find the site)
 - [ ] Optional: verify the domain in GitHub with a DNS TXT record
 
 ## Later
