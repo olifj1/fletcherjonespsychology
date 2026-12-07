@@ -13,7 +13,7 @@ All site files live in the repo root:
 
 - `index.html` (Home), `about.html`, `therapy.html`, `supervision.html`, `workshops.html`, `fees.html`, `contact.html` — one page per menu item. Header, menu and footer are repeated in each file: change all seven together.
 - `style.css` — all styling
-- `app.js` — header scroll state, mobile menu, scroll reveals, footer year. Reveals only hide content once app.js runs (`reveal-on` class) and a 2.5 s fallback shows everything; keep it that way.
+- `app.js` — header scroll state, mobile menu, scroll reveals, footer year. Reveals: an inline `<head>` script adds `reveal-on` (and removes it after 3 s if app.js never runs); app.js shows everything after 2.5 s regardless. Keep both safety nets.
 - `sw.js` — retired service worker; it only clears old caches and unregisters itself (no page reload). Keep it until there's no chance of old visitors returning (well into 2027), then delete it.
 - `icon-192.png`, `icon-512.png` — favicon / touch icon (FJ monogram on cream). Linked with `?v=2`; bump it if they change again.
 - `CNAME` — custom domain. **Never remove or change.**
@@ -27,7 +27,7 @@ All site files live in the repo root:
 - After a merge, start the next change from the updated `main`. If a PR is still open, add commits to it and update its description.
 - Keep TASKS.md (remove finished items) and CHANGELOG.md (one line per change) up to date in the same PR as the work.
 - Test before pushing: serve locally with `python3 -m http.server`, check pages in a headless browser for broken links, missing images and console errors, then tell the owner what to check on their phone.
-- `style.css` and `app.js` are linked with `?v=6`; bump the number when they change so phones fetch the new version.
+- `style.css` and `app.js` are linked with `?v=7`; bump the number when they change so phones fetch the new version.
 - Images go in `assets/`, sized sensibly for the web. If a changed image doesn't update live, add a version to its URL (`photo.jpg?v=2`).
 - UK English. Small, focused changes, one topic per PR.
 
