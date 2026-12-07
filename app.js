@@ -22,8 +22,12 @@ document.addEventListener("click", e => {
   if (header.classList.contains("menu-open") && !header.contains(e.target)) setMenu(false);
 });
 
-// Gentle reveal on scroll
+// Gentle reveal on scroll. Content is only hidden once this script is running,
+// and everything is shown after a short delay whatever happens, so a page can never stay half-blank.
 const reveals = document.querySelectorAll(".reveal");
+const showAll = () => reveals.forEach(el => el.classList.add("in"));
+document.documentElement.classList.add("reveal-on");
+setTimeout(showAll, 2500);
 if ("IntersectionObserver" in window) {
   const io = new IntersectionObserver(entries => {
     entries.forEach(entry => {
@@ -32,7 +36,7 @@ if ("IntersectionObserver" in window) {
   }, { rootMargin: "0px 0px -8% 0px", threshold: 0.08 });
   reveals.forEach(el => io.observe(el));
 } else {
-  reveals.forEach(el => el.classList.add("in"));
+  showAll();
 }
 
 // Clean up the old offline/app service worker for anyone who visited before it was removed.
