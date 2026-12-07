@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-07 — Kathryn's feedback: removed "About me" button from the home page; therapy summary box renamed "Psychological therapy at a glance"; supervision intro joined to the first paragraph; new contact-page note wording.
 - 2026-12-07 — Fix pages that could sit half-loaded or lose Kathryn's photo (seen on a laptop that had visited the old app version): fade-ins have two safety nets and show at once on Back; retired service worker no longer reloads the page. Stress-tested on slow/flaky connections, rapid clicking and returning visitors.
 - 2026-12-05 — Launch: removed `noindex` from all pages; added robots.txt and sitemap.xml.
 - 2026-12-05 — Portrait frame changed from arched to rounded rectangle (Kathryn's feedback).
