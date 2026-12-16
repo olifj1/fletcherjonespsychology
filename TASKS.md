@@ -11,7 +11,8 @@
 ## After launch
 - [ ] Privacy notice: Kathryn to confirm the bracketed items in the draft, then add it as a page linked from the footer
 - [ ] Google Search Console: verify the domain (DNS TXT record in IONOS), submit sitemap.xml, request indexing of the home page
-- [ ] Add the website link to Kathryn's Psychology Today profile (helps Google find the site)
+- [ ] Google Business Profile (category Psychologist, clinic address, Tuesday 09:00–15:00, website, room photos)
+- [ ] Add the website link to Kathryn's Psychology Today profile, BUPA Finder and other directories (same name/address everywhere)
 - [ ] Optional: verify the domain in GitHub with a DNS TXT record
 
 ## Later
