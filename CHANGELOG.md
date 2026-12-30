@@ -1,5 +1,6 @@
 # Changelog
 
+- 2026-12-30 — Added canonical link tags to all pages and pointed Home links at ./ so Google treats / and /index.html as one page.
 - 2026-12-16 — Local search: page titles mention Lichfield; full clinic address on Therapy and Contact pages; LocalBusiness structured data on the home page; sitemap dates refreshed.
 - 2026-12-07 — Kathryn's feedback: removed "About me" button from the home page; therapy summary box renamed "Psychological therapy at a glance"; supervision intro joined to the first paragraph; new contact-page note wording.
 - 2026-12-07 — Fix pages that could sit half-loaded or lose Kathryn's photo (seen on a laptop that had visited the old app version): fade-ins have two safety nets and show at once on Back; retired service worker no longer reloads the page. Stress-tested on slow/flaky connections, rapid clicking and returning visitors.
